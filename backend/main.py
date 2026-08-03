@@ -132,7 +132,6 @@ def history():
 def analytics():
     return get_topic_performance()
 
-
 @app.get("/trend")
 def trend():
     return get_score_trend()
