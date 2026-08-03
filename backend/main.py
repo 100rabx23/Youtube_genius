@@ -43,7 +43,6 @@ class QuizResult(BaseModel):
     total: int
 
 
-# ---------------- QUIZ GENERATION 
 @app.post("/process")
 async def process_video(request: QuizRequest):
     try:
