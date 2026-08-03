@@ -98,7 +98,7 @@ Transcript:
         raise HTTPException(status_code=500, detail=str(e))
 
 
-# ---------------- SAVE QUIZ RESULT -------------
+# ------------- SAVE QUIZ RESULT -------------
 
 @app.post("/submit")
 def submit_quiz(result: QuizResult):
