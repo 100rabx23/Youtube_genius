@@ -16,7 +16,7 @@ from database import (
     get_score_trend
 )
 
-# -------- INIT ---------
+
 
 app = FastAPI()
 
