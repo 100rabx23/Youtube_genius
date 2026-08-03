@@ -16,8 +16,6 @@ from database import (
     get_score_trend
 )
 
-
-
 app = FastAPI()
 
 app.add_middleware(
