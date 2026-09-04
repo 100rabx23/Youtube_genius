@@ -10,9 +10,6 @@ DB_NAME = os.path.join(BASE_DIR, "database.db")
 
 
 
-#12345678
-
-
 #1552
 
 def get_connection():
